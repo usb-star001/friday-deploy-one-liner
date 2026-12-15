@@ -1,0 +1,1 @@
+# friday-deploy-one-liner
